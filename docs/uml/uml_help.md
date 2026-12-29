@@ -924,17 +924,17 @@ flowchart TB
 
 ```mermaid
 flowchart TD
-    UI["presentation<br/>رابط کاربری"]
-    API["api<br/>کنترل‌کننده‌ها و مسیرها"]
-    Auth["auth<br/>احراز هویت و مجوزها"]
-    Users["users<br/>مدیریت کاربران"]
-    Planning["planning<br/>برنامه مطالعاتی"]
-    Performance["performance<br/>عملکرد روزانه"]
-    Exams["exams<br/>آزمون‌ها و نتایج"]
-    Reports["reports<br/>گزارش‌گیری"]
-    Messaging["qna<br/>پرسش و پاسخ"]
-    Domain["domain<br/>موجودیت‌ها و قواعد"]
-    Storage["storage<br/>دسترسی به داده"]
+    UI["presentation — رابط کاربری"]
+    API["api — کنترل‌کننده‌ها و مسیرها"]
+    Auth["auth — احراز هویت و مجوزها"]
+    Users["users — مدیریت کاربران"]
+    Planning["planning — برنامه مطالعاتی"]
+    Performance["performance — عملکرد روزانه"]
+    Exams["exams — آزمون‌ها و نتایج"]
+    Reports["reports — گزارش‌گیری"]
+    Messaging["qna — پرسش و پاسخ"]
+    Domain["domain — موجودیت‌ها و قواعد"]
+    Storage["storage — دسترسی به داده"]
     UI --> API
     API --> Auth
     API --> Users
@@ -970,7 +970,7 @@ flowchart TD
 ```mermaid
 flowchart TB
     subgraph Client["دستگاه کاربر"]
-      Browser["مرورگر وب<br/>رابط فارسی و RTL"]
+      Browser["مرورگر وب — رابط فارسی و RTL"]
     end
     subgraph Server["سرور سامانه"]
       Web["وب‌سرور / میزبان برنامه"]
